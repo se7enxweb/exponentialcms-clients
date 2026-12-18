@@ -110,7 +110,7 @@ Read more:
 |---|---|---|---|---|
 | Elixir and Erlang | [exponentialcms-client-elixir](https://github.com/se7enxweb/exponentialcms-client-elixir) | [Hex](https://hex.pm/packages/exponentialcms_client) | 0.0.2 | Released |
 | OCaml | [exponentialcms-client-ocaml](https://github.com/se7enxweb/exponentialcms-client-ocaml) | [opam](https://ocaml.org/p/exponentialcms-client) | 0.0.2 | Source on GitHub; the opam release is pending |
-| Haskell | [exponentialcms-client-haskell](https://github.com/se7enxweb/exponentialcms-client-haskell) | [Hackage](https://hackage.haskell.org/package/exponentialcms-client) | 0.0.1 | Source on GitHub; the Hackage release is pending |
+| Haskell | [exponentialcms-client-haskell](https://github.com/se7enxweb/exponentialcms-client-haskell) | [Hackage](https://hackage.haskell.org/package/exponentialcms-client) | 0.0.2 | Source on GitHub; the Hackage release is pending |
 
 ### Data and science
 
