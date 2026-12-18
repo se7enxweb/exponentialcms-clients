@@ -203,11 +203,12 @@ Read more:
 
 ## The Exponential app
 
-Read, edit and administer any Exponential site from a phone, tablet, desktop or browser. Every app is built to the same [specification](https://github.com/se7enxweb/exponential-app/blob/main/docs/spec.md), with the same three modes (Reader, Editor, Admin), the same white-label configuration and an About screen that leads to the documentation on [doc.exponential.earth](https://doc.exponential.earth). Editors sign in with their site account (OAuth 2 with PKCE).
+Nine Exponential apps read, edit and administer any Exponential site from a phone, tablet, desktop or browser. All nine are built to the same [specification](https://github.com/se7enxweb/exponential-app/blob/main/docs/spec.md), with the same three modes (Reader, Editor, Admin), the same white-label configuration and an About screen that leads to the documentation on [doc.exponential.earth](https://doc.exponential.earth). Editors sign in with their site account (OAuth 2 with PKCE).
 
 | App | Platforms | Built with | Source | Release tags |
 |---|---|---|---|---|
-| Exponential (Flutter) | iOS, Android, macOS, Windows, Linux, web | Flutter | [apps/flutter](https://github.com/se7enxweb/exponential-app/tree/main/apps/flutter) | `v*` |
+| Exponential (Flutter) | iOS, Android, macOS, Windows, Linux | Flutter | [apps/flutter](https://github.com/se7enxweb/exponential-app/tree/main/apps/flutter) | `v*` |
+| Exponential (Flutter) for the web | any modern browser | Flutter (web build) | [apps/flutter](https://github.com/se7enxweb/exponential-app/tree/main/apps/flutter) | [deployed to GitHub Pages](https://se7enxweb.github.io/exponential-app/) |
 | Exponential for the web | any modern browser, installable as a PWA | React + TypeScript | [apps/web](https://github.com/se7enxweb/exponential-app/tree/main/apps/web) | [deployed to GitHub Pages](https://se7enxweb.github.io/exponential-app/web/) |
 | Exponential Native | iPhone, iPad, Mac | SwiftUI | [apps/apple](https://github.com/se7enxweb/exponential-app/tree/main/apps/apple) | `apple-v*` |
 | Exponential for Windows | Windows 10 and 11 | WinUI 3 / C# | [apps/windows](https://github.com/se7enxweb/exponential-app/tree/main/apps/windows) | `windows-v*` |
