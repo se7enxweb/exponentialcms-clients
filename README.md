@@ -57,8 +57,8 @@ Read more:
 | Language or platform | Repository | Registry | Version | Status |
 |---|---|---|---|---|
 | C++/Qt | [exponentialcms-client-qt](https://github.com/se7enxweb/exponentialcms-client-qt) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-qt/releases) | 0.0.2 | Released |
-| Vala/GObject | [exponentialcms-client-vala](https://github.com/se7enxweb/exponentialcms-client-vala) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-vala/releases) | 0.0.2 | Released |
-| C++/WinRT | [exponentialcms-client-cppwinrt](https://github.com/se7enxweb/exponentialcms-client-cppwinrt) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-cppwinrt/releases) | 0.0.2 | Released |
+| Vala/GObject | [exponentialcms-client-vala](https://github.com/se7enxweb/exponentialcms-client-vala) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-vala/releases) | 0.0.3 | Released |
+| C++/WinRT | [exponentialcms-client-cppwinrt](https://github.com/se7enxweb/exponentialcms-client-cppwinrt) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-cppwinrt/releases) | 0.0.3 | Released |
 | C for Windows | [exponentialcms-client-win32](https://github.com/se7enxweb/exponentialcms-client-win32) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-win32/releases) | 0.0.3 | Released |
 
 ### Systems languages
@@ -123,7 +123,7 @@ Read more:
 
 | Language or platform | Repository | Registry | Version | Status |
 |---|---|---|---|---|
-| Haiku | [exponentialcms-client-haiku](https://github.com/se7enxweb/exponentialcms-client-haiku) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-haiku/releases) | 0.0.2 | Released |
+| Haiku | [exponentialcms-client-haiku](https://github.com/se7enxweb/exponentialcms-client-haiku) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-haiku/releases) | 0.0.3 | Released |
 | Amiga | [exponentialcms-client-amiga](https://github.com/se7enxweb/exponentialcms-client-amiga) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-amiga/releases) | 0.0.3 | Released |
 | C for DOS | [exponentialcms-client-dos](https://github.com/se7enxweb/exponentialcms-client-dos) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-dos/releases) | 0.0.3 | Released |
 | COBOL | [exponentialcms-client-cobol](https://github.com/se7enxweb/exponentialcms-client-cobol) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-cobol/releases) | 0.0.2 | Released |
