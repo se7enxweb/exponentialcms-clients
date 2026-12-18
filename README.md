@@ -59,7 +59,7 @@ Read more:
 | C++/Qt | [exponentialcms-client-qt](https://github.com/se7enxweb/exponentialcms-client-qt) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-qt/releases) | 0.0.2 | Released |
 | Vala/GObject | [exponentialcms-client-vala](https://github.com/se7enxweb/exponentialcms-client-vala) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-vala/releases) | 0.0.2 | Released |
 | C++/WinRT | [exponentialcms-client-cppwinrt](https://github.com/se7enxweb/exponentialcms-client-cppwinrt) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-cppwinrt/releases) | 0.0.2 | Released |
-| C for Windows | [exponentialcms-client-win32](https://github.com/se7enxweb/exponentialcms-client-win32) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-win32/releases) | 0.0.2 | Released |
+| C for Windows | [exponentialcms-client-win32](https://github.com/se7enxweb/exponentialcms-client-win32) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-win32/releases) | 0.0.3 | Released |
 
 ### Systems languages
 
@@ -70,9 +70,9 @@ Read more:
 | Zig | [exponentialcms-client-zig](https://github.com/se7enxweb/exponentialcms-client-zig) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-zig/releases) | 0.0.2 | Released |
 | D | [exponentialcms-client-d](https://github.com/se7enxweb/exponentialcms-client-d) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-d/releases) | 0.0.2 | Released |
 | Pascal | [exponentialcms-client-pascal](https://github.com/se7enxweb/exponentialcms-client-pascal) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-pascal/releases) | 0.0.2 | Released |
-| Nim | [exponentialcms-client-nim](https://github.com/se7enxweb/exponentialcms-client-nim) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-nim/releases) | 0.0.1 | Released |
-| Crystal | [exponentialcms-client-crystal](https://github.com/se7enxweb/exponentialcms-client-crystal) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-crystal/releases) | 0.0.1 | Released |
-| Ada | [exponentialcms-client-ada](https://github.com/se7enxweb/exponentialcms-client-ada) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-ada/releases) | 0.0.1 | Released |
+| Nim | [exponentialcms-client-nim](https://github.com/se7enxweb/exponentialcms-client-nim) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-nim/releases) | 0.0.2 | Released |
+| Crystal | [exponentialcms-client-crystal](https://github.com/se7enxweb/exponentialcms-client-crystal) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-crystal/releases) | 0.0.2 | Released |
+| Ada | [exponentialcms-client-ada](https://github.com/se7enxweb/exponentialcms-client-ada) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-ada/releases) | 0.0.2 | Released |
 | C++ | [exponentialcms-client-cpp](https://github.com/se7enxweb/exponentialcms-client-cpp) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-cpp/releases) | 0.0.2 | Released |
 
 ### JVM
@@ -81,8 +81,8 @@ Read more:
 |---|---|---|---|---|
 | Kotlin and Java | [exponentialcms-client-kotlin](https://github.com/se7enxweb/exponentialcms-client-kotlin) | [Maven Central](https://central.sonatype.com/artifact/earth.exponential/exponentialcms-client) | 0.0.3 | Released |
 | Java | [exponentialcms-client-java](https://github.com/se7enxweb/exponentialcms-client-java) | [Maven Central](https://central.sonatype.com/artifact/earth.exponential/exponentialcms-client-java) | 0.0.2 | Released |
-| Scala | [exponentialcms-client-scala](https://github.com/se7enxweb/exponentialcms-client-scala) | [Maven Central](https://central.sonatype.com/artifact/earth.exponential/exponentialcms-client-scala_3) | 0.0.1 | Released |
-| Clojure | [exponentialcms-client-clojure](https://github.com/se7enxweb/exponentialcms-client-clojure) | [Clojars](https://clojars.org/earth.exponential/exponentialcms-client-clojure) | 0.0.1 | Source on GitHub; the Clojars release is pending |
+| Scala | [exponentialcms-client-scala](https://github.com/se7enxweb/exponentialcms-client-scala) | [Maven Central](https://central.sonatype.com/artifact/earth.exponential/exponentialcms-client-scala_3) | 0.0.2 | Released |
+| Clojure | [exponentialcms-client-clojure](https://github.com/se7enxweb/exponentialcms-client-clojure) | [Clojars](https://clojars.org/earth.exponential/exponentialcms-client-clojure) | 0.0.2 | Source on GitHub; the Clojars release is pending |
 
 ### .NET
 
@@ -90,7 +90,7 @@ Read more:
 |---|---|---|---|---|
 | .NET (C#) | [exponentialcms-client-dotnet](https://github.com/se7enxweb/exponentialcms-client-dotnet) | [NuGet](https://www.nuget.org/packages/ExponentialCMS.Client) | 0.0.3 | Released |
 | PowerShell | [exponentialcms-powershell](https://github.com/se7enxweb/exponentialcms-powershell) | [PowerShell Gallery](https://www.powershellgallery.com/packages/ExponentialCMS) | 0.0.3 | Released |
-| F# | [exponentialcms-client-fsharp](https://github.com/se7enxweb/exponentialcms-client-fsharp) | [NuGet](https://www.nuget.org/packages/ExponentialCMS.Client.FSharp) | 0.0.1 | Source on GitHub; the NuGet release is pending |
+| F# | [exponentialcms-client-fsharp](https://github.com/se7enxweb/exponentialcms-client-fsharp) | [NuGet](https://www.nuget.org/packages/ExponentialCMS.Client.FSharp) | 0.0.2 | Source on GitHub; the NuGet release is pending |
 
 ### Scripting languages
 
@@ -116,16 +116,16 @@ Read more:
 
 | Language or platform | Repository | Registry | Version | Status |
 |---|---|---|---|---|
-| R | [exponentialcms-client-r](https://github.com/se7enxweb/exponentialcms-client-r) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-r/releases) | 0.0.1 | Released |
-| Julia | [exponentialcms-client-julia](https://github.com/se7enxweb/exponentialcms-client-julia) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-julia/releases) | 0.0.1 | Released |
+| R | [exponentialcms-client-r](https://github.com/se7enxweb/exponentialcms-client-r) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-r/releases) | 0.0.2 | Released |
+| Julia | [exponentialcms-client-julia](https://github.com/se7enxweb/exponentialcms-client-julia) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-julia/releases) | 0.0.2 | Released |
 
 ### Retro and alternative systems
 
 | Language or platform | Repository | Registry | Version | Status |
 |---|---|---|---|---|
 | Haiku | [exponentialcms-client-haiku](https://github.com/se7enxweb/exponentialcms-client-haiku) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-haiku/releases) | 0.0.2 | Released |
-| Amiga | [exponentialcms-client-amiga](https://github.com/se7enxweb/exponentialcms-client-amiga) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-amiga/releases) | 0.0.2 | Released |
-| C for DOS | [exponentialcms-client-dos](https://github.com/se7enxweb/exponentialcms-client-dos) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-dos/releases) | 0.0.2 | Released |
+| Amiga | [exponentialcms-client-amiga](https://github.com/se7enxweb/exponentialcms-client-amiga) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-amiga/releases) | 0.0.3 | Released |
+| C for DOS | [exponentialcms-client-dos](https://github.com/se7enxweb/exponentialcms-client-dos) | [GitHub releases](https://exponential.gateway.scarf.sh/exponentialcms-client-dos/releases) | 0.0.3 | Released |
 | COBOL | [exponentialcms-client-cobol](https://github.com/se7enxweb/exponentialcms-client-cobol) | [GitHub releases](https://github.com/se7enxweb/exponentialcms-client-cobol/releases) | 0.0.2 | Released |
 
 ### Embedded
